@@ -86,7 +86,7 @@ February 2026 – May 2026
 - Identified a negative aggregate profit at the 30% discount level.
 - Developed interactive Power BI dashboards to communicate business insights.
 
-🔗 **GitHub:** [https://github.com/Harshitha305/retail-pulse.git]
+🔗 **GitHub:** [https://github.com/Laaniya05/retail-pulse.git]
 
 
 ### 2. AI Agent for Windows Vulnerability & Network Scanning
