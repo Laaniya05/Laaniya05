@@ -97,7 +97,7 @@ February 2026 – May 2026
 - Collected system and process details for analysis.
 - Generated easy-to-read findings with suggested fixes.
   
-🔗 *GitHub:* [https://github.com/Harshitha305/AI-Agent-Based-windows-System.git]
+🔗 *GitHub:* [https://github.com/Laaniya05/AI-Agent-Based-windows-System.git]
 
 
 ### 3. Plant Disease Detection 
