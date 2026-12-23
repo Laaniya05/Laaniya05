@@ -130,7 +130,7 @@ February 2026 – May 2026
 - Stored order and payment records in MySQL.
 - Generated bills with automatic total calculation.
 
-🔗 *GitHub:* [https://github.com/Harshitha305/Canteen-Management.git]
+🔗 *GitHub:* [https://github.com/Laaniya05/Canteen-Management.git]
 
 
 
