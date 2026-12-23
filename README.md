@@ -108,7 +108,7 @@ February 2026 – May 2026
 - Created the user interface with React.js, HTML and CSS.
 - Integrated the Gemini API to provide disease information and guidance.
 
-🔗 **GitHub:** [https://github.com/Harshitha305/Plant-Disease-detection.git]
+🔗 **GitHub:** [https://github.com/Laaniya05/Plant-Disease-detection.git]
 
 
 ### 4. FarmFinance – Farm Financial Management System
