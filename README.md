@@ -119,7 +119,7 @@ February 2026 – May 2026
 - Calculated financial KPIs and analyzed crop-wise profitability.
 - Created monthly visualizations comparing income, expenses and net profit.
 
-🔗 **GitHub:** [https://github.com/Harshitha305/Farm-Finance.git]
+🔗 **GitHub:** [https://github.com/Laaniya05/Farm-Finance.git]
 
 
 ### 5. Canteen Management System
