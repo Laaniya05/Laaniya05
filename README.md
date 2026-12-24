@@ -130,10 +130,10 @@ February 2026 – May 2026
 - Sellers can add products, manage inventory and view orders.
 - Designed around five MySQL tables with triggers and stored procedures for order dates, stock updates and order lookup.
 
-🔗  **GitHub:** []
+🔗  **GitHub:** [https://github.com/Laaniya05/Pharmacy-Drug-Management.git]
 
 
-### 4. FarmFinance – Farm Financial Management System
+### 6. FarmFinance – Farm Financial Management System
 **Technologies:** React.js, Node.js, Express.js, MySQL, Python, Pandas, NumPy, Matplotlib, SQLAlchemy
 
 - Developed a full-stack application to track farm income, expenses and transactions.
@@ -144,7 +144,7 @@ February 2026 – May 2026
 🔗 **GitHub:** [https://github.com/Laaniya05/Farm-Finance.git]
 
 
-### 5. Canteen Management System
+### 7. Canteen Management System
 *Technologies:* Java, Swing, JDBC, MySQL
 
 - Developed an application to manage food orders and billing.
