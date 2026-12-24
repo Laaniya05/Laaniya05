@@ -3,7 +3,7 @@
 <h3 align="center">Entry-Level Data Analyst & Software Engineer | Python | SQL | Java | Power BI | Excel</h3>
 
 <p align="center">
-  <a href="">
+  <a href="linkedin.com/in/a-n-r-laaniya-9758b4457">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
   <a href="https://github.com/Laaniya05">
@@ -86,10 +86,21 @@ February 2026 – May 2026
 - Identified a negative aggregate profit at the 30% discount level.
 - Developed interactive Power BI dashboards to communicate business insights.
 
-🔗 **GitHub:** [https://github.com/Laaniya05/retail-pulse.git]
+🔗 **GitHub:** [https://github.com/Laaniya05/retail-pulse.git]     
 
 
-### 2. AI Agent for Windows Vulnerability & Network Scanning
+### 2. Pizza Sales Analysis
+**Technologies:** SQL Server, Power BI
+
+- Analyzed 48,620 sales records covering 21,350 orders.
+- Wrote SQL queries using aggregations, filtering, grouping and date functions.
+- Built a Power BI dashboard showing $817.86K revenue and 49,574 pizzas sold.
+- Identified best and worst sellers. Friday had the most orders, and Large pizzas contributed the most sales (45.89%).
+
+🔗 **GitHub:** [ https://github.com/Laaniya05/Pizza-Sales-Analysis-SQL-PowerBI.git]
+
+
+### 3. AI Agent for Windows Vulnerability & Network Scanning
 *Technologies:* Python, Nmap, psutil, Gemini API
 
 - Developed an AI agent to check Windows systems for security weaknesses.
@@ -100,7 +111,7 @@ February 2026 – May 2026
 🔗 *GitHub:* [https://github.com/Laaniya05/AI-Agent-Based-windows-System.git]
 
 
-### 3. Plant Disease Detection 
+### 4. Plant Disease Detection 
 **Technologies:** Python, TensorFlow, React.js, Gemini API, HTML, CSS
 
 - Built a web app that detects plant diseases from leaf images.
@@ -109,6 +120,17 @@ February 2026 – May 2026
 - Integrated the Gemini API to provide disease information and guidance.
 
 🔗 **GitHub:** [https://github.com/Laaniya05/Plant-Disease-detection.git]
+
+
+### 5. Pharmacy Drug Management System
+**Technologies:** Java (JSP), MySQL, HTML, CSS
+
+- Web app for buying and selling medicines, with separate customer and seller logins.
+- Customers can browse products, place orders and view order history.
+- Sellers can add products, manage inventory and view orders.
+- Designed around five MySQL tables with triggers and stored procedures for order dates, stock updates and order lookup.
+
+🔗  **GitHub:** []
 
 
 ### 4. FarmFinance – Farm Financial Management System
@@ -165,7 +187,7 @@ I'm always interested in connecting with professionals, learning new technologie
 
 <p align="center">
   <a href="mailto:anrlaaniya05@gmail.com">Email Me</a> |
-  <a href="">LinkedIn</a>
+  <a href="linkedin.com/in/a-n-r-laaniya-9758b4457">LinkedIn</a>
 </p>
 
 <p align="center">
